@@ -1,6 +1,6 @@
 # MathNote_V1.0
 MathNote_V1.0 for iPad Math formula Writing Tool
-Made by using GPT
+Made by using GPT.
 Not for Sale. For people who have difficulties to write math formula by hand.
 
 MathNote v1.0 — iPad용 수학 문서 웹 앱 프로토타입
